@@ -1,0 +1,7 @@
+{
+    "DESIGN_NAME": "c1355",
+    "VERILOG_FILES": "dir::src/*.v",
+    "CLOCK_PERIOD": 10,
+    "CLOCK_PORT": null,
+    "DESIGN_IS_CORE": true
+}

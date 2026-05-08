@@ -1,0 +1,7907 @@
+{
+  "circuit": "c880",
+  "nodes": [
+    [
+      "gate_0",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_18",
+        "output_wire": "N391",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_1",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_28",
+        "output_wire": "N309",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_2",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_30",
+        "output_wire": "N316",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_3",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_31",
+        "output_wire": "N317",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_4",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_32",
+        "output_wire": "N318",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_5",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_35",
+        "output_wire": "N323",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_6",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_44",
+        "output_wire": "N332",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_7",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_45",
+        "output_wire": "N333",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_8",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_46",
+        "output_wire": "N334",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_9",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_47",
+        "output_wire": "N335",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_10",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_48",
+        "output_wire": "N336",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_11",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_49",
+        "output_wire": "N337",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_12",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_50",
+        "output_wire": "N338",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_13",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_51",
+        "output_wire": "N339",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_14",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_52",
+        "output_wire": "N340",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_15",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_53",
+        "output_wire": "N341",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_16",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_68",
+        "output_wire": "N423",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_17",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_92",
+        "output_wire": "N406",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_18",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_95",
+        "output_wire": "N409",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_19",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_99",
+        "output_wire": "N413",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_20",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_102",
+        "output_wire": "N416",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_21",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_103",
+        "output_wire": "N417",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_22",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_111",
+        "output_wire": "N425",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_23",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_112",
+        "output_wire": "N426",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_24",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_118",
+        "output_wire": "N444",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_25",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_119",
+        "output_wire": "N445",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_26",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_129",
+        "output_wire": "N475",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_27",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_131",
+        "output_wire": "N477",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_28",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_133",
+        "output_wire": "N479",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_29",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_135",
+        "output_wire": "N481",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_30",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_148",
+        "output_wire": "N502",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_31",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_150",
+        "output_wire": "N504",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_32",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_152",
+        "output_wire": "N506",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_33",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_154",
+        "output_wire": "N508",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_34",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_156",
+        "output_wire": "N510",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_35",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_157",
+        "output_wire": "N511",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_36",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_158",
+        "output_wire": "N512",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_37",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_159",
+        "output_wire": "N513",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_38",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_160",
+        "output_wire": "N514",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_39",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_161",
+        "output_wire": "N515",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_40",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_162",
+        "output_wire": "N516",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_41",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_163",
+        "output_wire": "N517",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_42",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_168",
+        "output_wire": "N522",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_43",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_169",
+        "output_wire": "N523",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_44",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_170",
+        "output_wire": "N524",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_45",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_171",
+        "output_wire": "N525",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_46",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_172",
+        "output_wire": "N526",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_47",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_190",
+        "output_wire": "N552",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_48",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_201",
+        "output_wire": "N587",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_49",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_202",
+        "output_wire": "N588",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_50",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_203",
+        "output_wire": "N589",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_51",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_206",
+        "output_wire": "N596",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_52",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_209",
+        "output_wire": "N605",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_53",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_212",
+        "output_wire": "N615",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_54",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_215",
+        "output_wire": "N624",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_55",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_218",
+        "output_wire": "N631",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_56",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_221",
+        "output_wire": "N640",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_57",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_224",
+        "output_wire": "N650",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_58",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_227",
+        "output_wire": "N659",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_59",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_231",
+        "output_wire": "N665",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_60",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_234",
+        "output_wire": "N673",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_61",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_237",
+        "output_wire": "N682",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_62",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_240",
+        "output_wire": "N692",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_63",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_243",
+        "output_wire": "N700",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_64",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_246",
+        "output_wire": "N708",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_65",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_249",
+        "output_wire": "N717",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_66",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_252",
+        "output_wire": "N727",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_67",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_258",
+        "output_wire": "N736",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_68",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_259",
+        "output_wire": "N737",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_69",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_261",
+        "output_wire": "N739",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_70",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_262",
+        "output_wire": "N740",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_71",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_264",
+        "output_wire": "N742",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_72",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_265",
+        "output_wire": "N743",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_73",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_267",
+        "output_wire": "N745",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_74",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_268",
+        "output_wire": "N746",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_75",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_270",
+        "output_wire": "N748",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_76",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_271",
+        "output_wire": "N749",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_77",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_273",
+        "output_wire": "N751",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_78",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_274",
+        "output_wire": "N752",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_79",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_276",
+        "output_wire": "N754",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_80",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_277",
+        "output_wire": "N755",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_81",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_280",
+        "output_wire": "N758",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_82",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_281",
+        "output_wire": "N759",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_83",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_282",
+        "output_wire": "N760",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_84",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_304",
+        "output_wire": "N789",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_85",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_306",
+        "output_wire": "N791",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_86",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_308",
+        "output_wire": "N793",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_87",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_309",
+        "output_wire": "N794",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_88",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_317",
+        "output_wire": "N807",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_89",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_318",
+        "output_wire": "N808",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_90",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_319",
+        "output_wire": "N809",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_91",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_320",
+        "output_wire": "N810",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_92",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_334",
+        "output_wire": "N831",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_93",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_336",
+        "output_wire": "N833",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_94",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_338",
+        "output_wire": "N835",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_95",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_339",
+        "output_wire": "N836",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_96",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_352",
+        "output_wire": "N849",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_97",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_354",
+        "output_wire": "N851",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_98",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_355",
+        "output_wire": "N852",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_99",
+      {
+        "gate_type": "and",
+        "gate_name": "AND2_356",
+        "output_wire": "N853",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_100",
+      {
+        "gate_type": "and",
+        "gate_name": "AND3_3",
+        "output_wire": "N390",
+        "num_inputs": 3,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_101",
+      {
+        "gate_type": "and",
+        "gate_name": "AND3_4",
+        "output_wire": "N447",
+        "num_inputs": 3,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_102",
+      {
+        "gate_type": "and",
+        "gate_name": "AND3_10",
+        "output_wire": "N287",
+        "num_inputs": 3,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_103",
+      {
+        "gate_type": "and",
+        "gate_name": "AND3_11",
+        "output_wire": "N388",
+        "num_inputs": 3,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_104",
+      {
+        "gate_type": "and",
+        "gate_name": "AND3_12",
+        "output_wire": "N389",
+        "num_inputs": 3,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_105",
+      {
+        "gate_type": "and",
+        "gate_name": "AND3_14",
+        "output_wire": "N293",
+        "num_inputs": 3,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_106",
+      {
+        "gate_type": "and",
+        "gate_name": "AND3_15",
+        "output_wire": "N294",
+        "num_inputs": 3,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_107",
+      {
+        "gate_type": "and",
+        "gate_name": "AND3_16",
+        "output_wire": "N295",
+        "num_inputs": 3,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_108",
+      {
+        "gate_type": "and",
+        "gate_name": "AND3_17",
+        "output_wire": "N296",
+        "num_inputs": 3,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_109",
+      {
+        "gate_type": "and",
+        "gate_name": "AND3_113",
+        "output_wire": "N427",
+        "num_inputs": 3,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_110",
+      {
+        "gate_type": "nand",
+        "gate_name": "NAND2_8",
+        "output_wire": "N285",
+        "num_inputs": 2,
+        "type_onehot": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_111",
+      {
+        "gate_type": "nand",
+        "gate_name": "NAND2_20",
+        "output_wire": "N301",
+        "num_inputs": 2,
+        "type_onehot": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_112",
+      {
+        "gate_type": "nand",
+        "gate_name": "NAND2_22",
+        "output_wire": "N303",
+        "num_inputs": 2,
+        "type_onehot": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_113",
+      {
+        "gate_type": "nand",
+        "gate_name": "NAND2_24",
+        "output_wire": "N305",
+        "num_inputs": 2,
+        "type_onehot": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_114",
+      {
+        "gate_type": "nand",
+        "gate_name": "NAND2_26",
+        "output_wire": "N307",
+        "num_inputs": 2,
+        "type_onehot": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_115",
+      {
+        "gate_type": "nand",
+        "gate_name": "NAND2_33",
+        "output_wire": "N319",
+        "num_inputs": 2,
+        "type_onehot": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_116",
+      {
+        "gate_type": "nand",
+        "gate_name": "NAND2_36",
+        "output_wire": "N324",
+        "num_inputs": 2,
+        "type_onehot": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_117",
+      {
+        "gate_type": "nand",
+        "gate_name": "NAND2_38",
+        "output_wire": "N326",
+        "num_inputs": 2,
+        "type_onehot": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_118",
+      {
+        "gate_type": "nand",
+        "gate_name": "NAND2_40",
+        "output_wire": "N328",
+        "num_inputs": 2,
+        "type_onehot": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_119",
+      {
+        "gate_type": "nand",
+        "gate_name": "NAND2_42",
+        "output_wire": "N330",
+        "num_inputs": 2,
+        "type_onehot": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_120",
+      {
+        "gate_type": "nand",
+        "gate_name": "NAND2_67",
+        "output_wire": "N355",
+        "num_inputs": 2,
+        "type_onehot": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_121",
+      {
+        "gate_type": "nand",
+        "gate_name": "NAND2_69",
+        "output_wire": "N357",
+        "num_inputs": 2,
+        "type_onehot": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_122",
+      {
+        "gate_type": "nand",
+        "gate_name": "NAND2_70",
+        "output_wire": "N360",
+        "num_inputs": 2,
+        "type_onehot": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_123",
+      {
+        "gate_type": "nand",
+        "gate_name": "NAND2_71",
+        "output_wire": "N363",
+        "num_inputs": 2,
+        "type_onehot": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_124",
+      {
+        "gate_type": "nand",
+        "gate_name": "NAND2_72",
+        "output_wire": "N366",
+        "num_inputs": 2,
+        "type_onehot": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_125",
+      {
+        "gate_type": "nand",
+        "gate_name": "NAND2_75",
+        "output_wire": "N376",
+        "num_inputs": 2,
+        "type_onehot": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_126",
+      {
+        "gate_type": "nand",
+        "gate_name": "NAND2_76",
+        "output_wire": "N379",
+        "num_inputs": 2,
+        "type_onehot": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_127",
+      {
+        "gate_type": "nand",
+        "gate_name": "NAND2_77",
+        "output_wire": "N382",
+        "num_inputs": 2,
+        "type_onehot": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_128",
+      {
+        "gate_type": "nand",
+        "gate_name": "NAND2_78",
+        "output_wire": "N385",
+        "num_inputs": 2,
+        "type_onehot": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_129",
+      {
+        "gate_type": "nand",
+        "gate_name": "NAND2_96",
+        "output_wire": "N410",
+        "num_inputs": 2,
+        "type_onehot": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_130",
+      {
+        "gate_type": "nand",
+        "gate_name": "NAND2_128",
+        "output_wire": "N466",
+        "num_inputs": 2,
+        "type_onehot": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_131",
+      {
+        "gate_type": "nand",
+        "gate_name": "NAND2_137",
+        "output_wire": "N483",
+        "num_inputs": 2,
+        "type_onehot": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_132",
+      {
+        "gate_type": "nand",
+        "gate_name": "NAND2_144",
+        "output_wire": "N498",
+        "num_inputs": 2,
+        "type_onehot": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_133",
+      {
+        "gate_type": "nand",
+        "gate_name": "NAND2_146",
+        "output_wire": "N500",
+        "num_inputs": 2,
+        "type_onehot": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_134",
+      {
+        "gate_type": "nand",
+        "gate_name": "NAND2_164",
+        "output_wire": "N518",
+        "num_inputs": 2,
+        "type_onehot": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_135",
+      {
+        "gate_type": "nand",
+        "gate_name": "NAND2_166",
+        "output_wire": "N520",
+        "num_inputs": 2,
+        "type_onehot": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_136",
+      {
+        "gate_type": "nand",
+        "gate_name": "NAND2_173",
+        "output_wire": "N527",
+        "num_inputs": 2,
+        "type_onehot": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_137",
+      {
+        "gate_type": "nand",
+        "gate_name": "NAND2_174",
+        "output_wire": "N528",
+        "num_inputs": 2,
+        "type_onehot": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_138",
+      {
+        "gate_type": "nand",
+        "gate_name": "NAND2_175",
+        "output_wire": "N529",
+        "num_inputs": 2,
+        "type_onehot": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_139",
+      {
+        "gate_type": "nand",
+        "gate_name": "NAND2_176",
+        "output_wire": "N530",
+        "num_inputs": 2,
+        "type_onehot": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_140",
+      {
+        "gate_type": "nand",
+        "gate_name": "NAND2_177",
+        "output_wire": "N533",
+        "num_inputs": 2,
+        "type_onehot": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_141",
+      {
+        "gate_type": "nand",
+        "gate_name": "NAND2_186",
+        "output_wire": "N544",
+        "num_inputs": 2,
+        "type_onehot": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_142",
+      {
+        "gate_type": "nand",
+        "gate_name": "NAND2_187",
+        "output_wire": "N547",
+        "num_inputs": 2,
+        "type_onehot": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_143",
+      {
+        "gate_type": "nand",
+        "gate_name": "NAND2_191",
+        "output_wire": "N553",
+        "num_inputs": 2,
+        "type_onehot": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_144",
+      {
+        "gate_type": "nand",
+        "gate_name": "NAND2_192",
+        "output_wire": "N557",
+        "num_inputs": 2,
+        "type_onehot": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_145",
+      {
+        "gate_type": "nand",
+        "gate_name": "NAND2_193",
+        "output_wire": "N561",
+        "num_inputs": 2,
+        "type_onehot": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_146",
+      {
+        "gate_type": "nand",
+        "gate_name": "NAND2_194",
+        "output_wire": "N565",
+        "num_inputs": 2,
+        "type_onehot": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_147",
+      {
+        "gate_type": "nand",
+        "gate_name": "NAND2_195",
+        "output_wire": "N569",
+        "num_inputs": 2,
+        "type_onehot": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_148",
+      {
+        "gate_type": "nand",
+        "gate_name": "NAND2_196",
+        "output_wire": "N573",
+        "num_inputs": 2,
+        "type_onehot": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_149",
+      {
+        "gate_type": "nand",
+        "gate_name": "NAND2_197",
+        "output_wire": "N577",
+        "num_inputs": 2,
+        "type_onehot": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_150",
+      {
+        "gate_type": "nand",
+        "gate_name": "NAND2_198",
+        "output_wire": "N581",
+        "num_inputs": 2,
+        "type_onehot": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_151",
+      {
+        "gate_type": "nand",
+        "gate_name": "NAND2_204",
+        "output_wire": "N590",
+        "num_inputs": 2,
+        "type_onehot": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_152",
+      {
+        "gate_type": "nand",
+        "gate_name": "NAND2_207",
+        "output_wire": "N597",
+        "num_inputs": 2,
+        "type_onehot": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_153",
+      {
+        "gate_type": "nand",
+        "gate_name": "NAND2_210",
+        "output_wire": "N606",
+        "num_inputs": 2,
+        "type_onehot": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_154",
+      {
+        "gate_type": "nand",
+        "gate_name": "NAND2_213",
+        "output_wire": "N616",
+        "num_inputs": 2,
+        "type_onehot": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_155",
+      {
+        "gate_type": "nand",
+        "gate_name": "NAND2_216",
+        "output_wire": "N625",
+        "num_inputs": 2,
+        "type_onehot": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_156",
+      {
+        "gate_type": "nand",
+        "gate_name": "NAND2_219",
+        "output_wire": "N632",
+        "num_inputs": 2,
+        "type_onehot": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_157",
+      {
+        "gate_type": "nand",
+        "gate_name": "NAND2_222",
+        "output_wire": "N641",
+        "num_inputs": 2,
+        "type_onehot": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_158",
+      {
+        "gate_type": "nand",
+        "gate_name": "NAND2_225",
+        "output_wire": "N651",
+        "num_inputs": 2,
+        "type_onehot": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_159",
+      {
+        "gate_type": "nand",
+        "gate_name": "NAND2_254",
+        "output_wire": "N732",
+        "num_inputs": 2,
+        "type_onehot": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_160",
+      {
+        "gate_type": "nand",
+        "gate_name": "NAND2_283",
+        "output_wire": "N761",
+        "num_inputs": 2,
+        "type_onehot": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_161",
+      {
+        "gate_type": "nand",
+        "gate_name": "NAND2_284",
+        "output_wire": "N762",
+        "num_inputs": 2,
+        "type_onehot": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_162",
+      {
+        "gate_type": "nand",
+        "gate_name": "NAND2_286",
+        "output_wire": "N764",
+        "num_inputs": 2,
+        "type_onehot": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_163",
+      {
+        "gate_type": "nand",
+        "gate_name": "NAND2_287",
+        "output_wire": "N765",
+        "num_inputs": 2,
+        "type_onehot": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_164",
+      {
+        "gate_type": "nand",
+        "gate_name": "NAND2_299",
+        "output_wire": "N782",
+        "num_inputs": 2,
+        "type_onehot": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_165",
+      {
+        "gate_type": "nand",
+        "gate_name": "NAND2_310",
+        "output_wire": "N795",
+        "num_inputs": 2,
+        "type_onehot": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_166",
+      {
+        "gate_type": "nand",
+        "gate_name": "NAND2_311",
+        "output_wire": "N796",
+        "num_inputs": 2,
+        "type_onehot": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_167",
+      {
+        "gate_type": "nand",
+        "gate_name": "NAND2_322",
+        "output_wire": "N812",
+        "num_inputs": 2,
+        "type_onehot": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_168",
+      {
+        "gate_type": "nand",
+        "gate_name": "NAND2_327",
+        "output_wire": "N822",
+        "num_inputs": 2,
+        "type_onehot": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_169",
+      {
+        "gate_type": "nand",
+        "gate_name": "NAND2_344",
+        "output_wire": "N841",
+        "num_inputs": 2,
+        "type_onehot": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_170",
+      {
+        "gate_type": "nand",
+        "gate_name": "NAND3_117",
+        "output_wire": "N443",
+        "num_inputs": 3,
+        "type_onehot": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_171",
+      {
+        "gate_type": "nand",
+        "gate_name": "NAND3_255",
+        "output_wire": "N733",
+        "num_inputs": 3,
+        "type_onehot": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_172",
+      {
+        "gate_type": "nand",
+        "gate_name": "NAND3_285",
+        "output_wire": "N763",
+        "num_inputs": 3,
+        "type_onehot": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_173",
+      {
+        "gate_type": "nand",
+        "gate_name": "NAND3_288",
+        "output_wire": "N766",
+        "num_inputs": 3,
+        "type_onehot": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_174",
+      {
+        "gate_type": "nand",
+        "gate_name": "NAND3_297",
+        "output_wire": "N778",
+        "num_inputs": 3,
+        "type_onehot": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_175",
+      {
+        "gate_type": "nand",
+        "gate_name": "NAND3_323",
+        "output_wire": "N813",
+        "num_inputs": 3,
+        "type_onehot": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_176",
+      {
+        "gate_type": "nand",
+        "gate_name": "NAND3_326",
+        "output_wire": "N819",
+        "num_inputs": 3,
+        "type_onehot": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_177",
+      {
+        "gate_type": "nand",
+        "gate_name": "NAND3_340",
+        "output_wire": "N863",
+        "num_inputs": 3,
+        "type_onehot": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_178",
+      {
+        "gate_type": "nand",
+        "gate_name": "NAND3_357",
+        "output_wire": "N874",
+        "num_inputs": 3,
+        "type_onehot": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_179",
+      {
+        "gate_type": "nand",
+        "gate_name": "NAND3_370",
+        "output_wire": "N878",
+        "num_inputs": 3,
+        "type_onehot": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_180",
+      {
+        "gate_type": "nand",
+        "gate_name": "NAND3_371",
+        "output_wire": "N879",
+        "num_inputs": 3,
+        "type_onehot": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_181",
+      {
+        "gate_type": "nand",
+        "gate_name": "NAND3_372",
+        "output_wire": "N880",
+        "num_inputs": 3,
+        "type_onehot": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_182",
+      {
+        "gate_type": "nand",
+        "gate_name": "NAND4_1",
+        "output_wire": "N269",
+        "num_inputs": 4,
+        "type_onehot": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_183",
+      {
+        "gate_type": "nand",
+        "gate_name": "NAND4_2",
+        "output_wire": "N270",
+        "num_inputs": 4,
+        "type_onehot": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_184",
+      {
+        "gate_type": "nand",
+        "gate_name": "NAND4_5",
+        "output_wire": "N279",
+        "num_inputs": 4,
+        "type_onehot": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_185",
+      {
+        "gate_type": "nand",
+        "gate_name": "NAND4_6",
+        "output_wire": "N280",
+        "num_inputs": 4,
+        "type_onehot": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_186",
+      {
+        "gate_type": "nand",
+        "gate_name": "NAND4_116",
+        "output_wire": "N442",
+        "num_inputs": 4,
+        "type_onehot": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_187",
+      {
+        "gate_type": "nand",
+        "gate_name": "NAND4_256",
+        "output_wire": "N734",
+        "num_inputs": 4,
+        "type_onehot": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_188",
+      {
+        "gate_type": "nand",
+        "gate_name": "NAND4_295",
+        "output_wire": "N773",
+        "num_inputs": 4,
+        "type_onehot": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_189",
+      {
+        "gate_type": "nand",
+        "gate_name": "NAND4_321",
+        "output_wire": "N850",
+        "num_inputs": 4,
+        "type_onehot": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_190",
+      {
+        "gate_type": "nand",
+        "gate_name": "NAND4_324",
+        "output_wire": "N814",
+        "num_inputs": 4,
+        "type_onehot": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_191",
+      {
+        "gate_type": "nand",
+        "gate_name": "NAND4_325",
+        "output_wire": "N815",
+        "num_inputs": 4,
+        "type_onehot": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_192",
+      {
+        "gate_type": "nand",
+        "gate_name": "NAND4_341",
+        "output_wire": "N864",
+        "num_inputs": 4,
+        "type_onehot": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_193",
+      {
+        "gate_type": "nand",
+        "gate_name": "NAND4_342",
+        "output_wire": "N865",
+        "num_inputs": 4,
+        "type_onehot": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_194",
+      {
+        "gate_type": "nor",
+        "gate_name": "NOR2_34",
+        "output_wire": "N322",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_195",
+      {
+        "gate_type": "nor",
+        "gate_name": "NOR2_74",
+        "output_wire": "N375",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_196",
+      {
+        "gate_type": "nor",
+        "gate_name": "NOR2_126",
+        "output_wire": "N460",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_197",
+      {
+        "gate_type": "nor",
+        "gate_name": "NOR2_127",
+        "output_wire": "N463",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_198",
+      {
+        "gate_type": "nor",
+        "gate_name": "NOR2_142",
+        "output_wire": "N492",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_199",
+      {
+        "gate_type": "nor",
+        "gate_name": "NOR2_143",
+        "output_wire": "N495",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_200",
+      {
+        "gate_type": "nor",
+        "gate_name": "NOR2_149",
+        "output_wire": "N503",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_201",
+      {
+        "gate_type": "nor",
+        "gate_name": "NOR2_151",
+        "output_wire": "N505",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_202",
+      {
+        "gate_type": "nor",
+        "gate_name": "NOR2_153",
+        "output_wire": "N507",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_203",
+      {
+        "gate_type": "nor",
+        "gate_name": "NOR2_155",
+        "output_wire": "N509",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_204",
+      {
+        "gate_type": "nor",
+        "gate_name": "NOR2_178",
+        "output_wire": "N536",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_205",
+      {
+        "gate_type": "nor",
+        "gate_name": "NOR2_179",
+        "output_wire": "N537",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_206",
+      {
+        "gate_type": "nor",
+        "gate_name": "NOR2_180",
+        "output_wire": "N538",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_207",
+      {
+        "gate_type": "nor",
+        "gate_name": "NOR2_181",
+        "output_wire": "N539",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_208",
+      {
+        "gate_type": "nor",
+        "gate_name": "NOR2_182",
+        "output_wire": "N540",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_209",
+      {
+        "gate_type": "nor",
+        "gate_name": "NOR2_183",
+        "output_wire": "N541",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_210",
+      {
+        "gate_type": "nor",
+        "gate_name": "NOR2_184",
+        "output_wire": "N542",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_211",
+      {
+        "gate_type": "nor",
+        "gate_name": "NOR2_185",
+        "output_wire": "N543",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_212",
+      {
+        "gate_type": "nor",
+        "gate_name": "NOR2_228",
+        "output_wire": "N767",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_213",
+      {
+        "gate_type": "nor",
+        "gate_name": "NOR2_229",
+        "output_wire": "N768",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_214",
+      {
+        "gate_type": "nor",
+        "gate_name": "NOR2_232",
+        "output_wire": "N669",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_215",
+      {
+        "gate_type": "nor",
+        "gate_name": "NOR2_235",
+        "output_wire": "N677",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_216",
+      {
+        "gate_type": "nor",
+        "gate_name": "NOR2_238",
+        "output_wire": "N686",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_217",
+      {
+        "gate_type": "nor",
+        "gate_name": "NOR2_241",
+        "output_wire": "N696",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_218",
+      {
+        "gate_type": "nor",
+        "gate_name": "NOR2_244",
+        "output_wire": "N704",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_219",
+      {
+        "gate_type": "nor",
+        "gate_name": "NOR2_247",
+        "output_wire": "N712",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_220",
+      {
+        "gate_type": "nor",
+        "gate_name": "NOR2_250",
+        "output_wire": "N721",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_221",
+      {
+        "gate_type": "nor",
+        "gate_name": "NOR2_253",
+        "output_wire": "N731",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_222",
+      {
+        "gate_type": "nor",
+        "gate_name": "NOR2_279",
+        "output_wire": "N757",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_223",
+      {
+        "gate_type": "nor",
+        "gate_name": "NOR2_291",
+        "output_wire": "N769",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_224",
+      {
+        "gate_type": "nor",
+        "gate_name": "NOR2_292",
+        "output_wire": "N770",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_225",
+      {
+        "gate_type": "nor",
+        "gate_name": "NOR2_293",
+        "output_wire": "N771",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_226",
+      {
+        "gate_type": "nor",
+        "gate_name": "NOR2_294",
+        "output_wire": "N772",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_227",
+      {
+        "gate_type": "nor",
+        "gate_name": "NOR2_296",
+        "output_wire": "N777",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_228",
+      {
+        "gate_type": "nor",
+        "gate_name": "NOR2_298",
+        "output_wire": "N781",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_229",
+      {
+        "gate_type": "nor",
+        "gate_name": "NOR2_300",
+        "output_wire": "N785",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_230",
+      {
+        "gate_type": "nor",
+        "gate_name": "NOR2_301",
+        "output_wire": "N786",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_231",
+      {
+        "gate_type": "nor",
+        "gate_name": "NOR2_302",
+        "output_wire": "N787",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_232",
+      {
+        "gate_type": "nor",
+        "gate_name": "NOR2_303",
+        "output_wire": "N788",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_233",
+      {
+        "gate_type": "nor",
+        "gate_name": "NOR2_305",
+        "output_wire": "N790",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_234",
+      {
+        "gate_type": "nor",
+        "gate_name": "NOR2_307",
+        "output_wire": "N792",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_235",
+      {
+        "gate_type": "nor",
+        "gate_name": "NOR2_312",
+        "output_wire": "N802",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_236",
+      {
+        "gate_type": "nor",
+        "gate_name": "NOR2_313",
+        "output_wire": "N803",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_237",
+      {
+        "gate_type": "nor",
+        "gate_name": "NOR2_314",
+        "output_wire": "N804",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_238",
+      {
+        "gate_type": "nor",
+        "gate_name": "NOR2_315",
+        "output_wire": "N805",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_239",
+      {
+        "gate_type": "nor",
+        "gate_name": "NOR2_316",
+        "output_wire": "N806",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_240",
+      {
+        "gate_type": "nor",
+        "gate_name": "NOR2_328",
+        "output_wire": "N825",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_241",
+      {
+        "gate_type": "nor",
+        "gate_name": "NOR2_329",
+        "output_wire": "N826",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_242",
+      {
+        "gate_type": "nor",
+        "gate_name": "NOR2_330",
+        "output_wire": "N827",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_243",
+      {
+        "gate_type": "nor",
+        "gate_name": "NOR2_331",
+        "output_wire": "N828",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_244",
+      {
+        "gate_type": "nor",
+        "gate_name": "NOR2_333",
+        "output_wire": "N830",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_245",
+      {
+        "gate_type": "nor",
+        "gate_name": "NOR2_335",
+        "output_wire": "N832",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_246",
+      {
+        "gate_type": "nor",
+        "gate_name": "NOR2_337",
+        "output_wire": "N834",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_247",
+      {
+        "gate_type": "nor",
+        "gate_name": "NOR2_345",
+        "output_wire": "N842",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_248",
+      {
+        "gate_type": "nor",
+        "gate_name": "NOR2_346",
+        "output_wire": "N843",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_249",
+      {
+        "gate_type": "nor",
+        "gate_name": "NOR2_347",
+        "output_wire": "N844",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_250",
+      {
+        "gate_type": "nor",
+        "gate_name": "NOR2_348",
+        "output_wire": "N845",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_251",
+      {
+        "gate_type": "nor",
+        "gate_name": "NOR2_362",
+        "output_wire": "N859",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_252",
+      {
+        "gate_type": "nor",
+        "gate_name": "NOR2_363",
+        "output_wire": "N860",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_253",
+      {
+        "gate_type": "nor",
+        "gate_name": "NOR2_364",
+        "output_wire": "N861",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_254",
+      {
+        "gate_type": "not",
+        "gate_name": "NOT1_54",
+        "output_wire": "N418",
+        "num_inputs": 1,
+        "type_onehot": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_255",
+      {
+        "gate_type": "not",
+        "gate_name": "NOT1_55",
+        "output_wire": "N343",
+        "num_inputs": 1,
+        "type_onehot": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_256",
+      {
+        "gate_type": "not",
+        "gate_name": "NOT1_59",
+        "output_wire": "N347",
+        "num_inputs": 1,
+        "type_onehot": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_257",
+      {
+        "gate_type": "not",
+        "gate_name": "NOT1_63",
+        "output_wire": "N420",
+        "num_inputs": 1,
+        "type_onehot": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_258",
+      {
+        "gate_type": "not",
+        "gate_name": "NOT1_64",
+        "output_wire": "N352",
+        "num_inputs": 1,
+        "type_onehot": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_259",
+      {
+        "gate_type": "not",
+        "gate_name": "NOT1_65",
+        "output_wire": "N421",
+        "num_inputs": 1,
+        "type_onehot": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_260",
+      {
+        "gate_type": "not",
+        "gate_name": "NOT1_66",
+        "output_wire": "N422",
+        "num_inputs": 1,
+        "type_onehot": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_261",
+      {
+        "gate_type": "not",
+        "gate_name": "NOT1_87",
+        "output_wire": "N448",
+        "num_inputs": 1,
+        "type_onehot": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_262",
+      {
+        "gate_type": "not",
+        "gate_name": "NOT1_88",
+        "output_wire": "N449",
+        "num_inputs": 1,
+        "type_onehot": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_263",
+      {
+        "gate_type": "not",
+        "gate_name": "NOT1_89",
+        "output_wire": "N450",
+        "num_inputs": 1,
+        "type_onehot": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_264",
+      {
+        "gate_type": "not",
+        "gate_name": "NOT1_90",
+        "output_wire": "N404",
+        "num_inputs": 1,
+        "type_onehot": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_265",
+      {
+        "gate_type": "not",
+        "gate_name": "NOT1_91",
+        "output_wire": "N405",
+        "num_inputs": 1,
+        "type_onehot": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_266",
+      {
+        "gate_type": "not",
+        "gate_name": "NOT1_93",
+        "output_wire": "N407",
+        "num_inputs": 1,
+        "type_onehot": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_267",
+      {
+        "gate_type": "not",
+        "gate_name": "NOT1_94",
+        "output_wire": "N408",
+        "num_inputs": 1,
+        "type_onehot": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_268",
+      {
+        "gate_type": "not",
+        "gate_name": "NOT1_97",
+        "output_wire": "N411",
+        "num_inputs": 1,
+        "type_onehot": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_269",
+      {
+        "gate_type": "not",
+        "gate_name": "NOT1_98",
+        "output_wire": "N412",
+        "num_inputs": 1,
+        "type_onehot": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_270",
+      {
+        "gate_type": "not",
+        "gate_name": "NOT1_100",
+        "output_wire": "N414",
+        "num_inputs": 1,
+        "type_onehot": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_271",
+      {
+        "gate_type": "not",
+        "gate_name": "NOT1_101",
+        "output_wire": "N415",
+        "num_inputs": 1,
+        "type_onehot": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_272",
+      {
+        "gate_type": "not",
+        "gate_name": "NOT1_188",
+        "output_wire": "N550",
+        "num_inputs": 1,
+        "type_onehot": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_273",
+      {
+        "gate_type": "not",
+        "gate_name": "NOT1_189",
+        "output_wire": "N551",
+        "num_inputs": 1,
+        "type_onehot": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_274",
+      {
+        "gate_type": "not",
+        "gate_name": "NOT1_199",
+        "output_wire": "N585",
+        "num_inputs": 1,
+        "type_onehot": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_275",
+      {
+        "gate_type": "not",
+        "gate_name": "NOT1_200",
+        "output_wire": "N586",
+        "num_inputs": 1,
+        "type_onehot": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_276",
+      {
+        "gate_type": "not",
+        "gate_name": "NOT1_230",
+        "output_wire": "N662",
+        "num_inputs": 1,
+        "type_onehot": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_277",
+      {
+        "gate_type": "not",
+        "gate_name": "NOT1_233",
+        "output_wire": "N670",
+        "num_inputs": 1,
+        "type_onehot": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_278",
+      {
+        "gate_type": "not",
+        "gate_name": "NOT1_236",
+        "output_wire": "N678",
+        "num_inputs": 1,
+        "type_onehot": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_279",
+      {
+        "gate_type": "not",
+        "gate_name": "NOT1_239",
+        "output_wire": "N687",
+        "num_inputs": 1,
+        "type_onehot": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_280",
+      {
+        "gate_type": "not",
+        "gate_name": "NOT1_242",
+        "output_wire": "N697",
+        "num_inputs": 1,
+        "type_onehot": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_281",
+      {
+        "gate_type": "not",
+        "gate_name": "NOT1_245",
+        "output_wire": "N705",
+        "num_inputs": 1,
+        "type_onehot": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_282",
+      {
+        "gate_type": "not",
+        "gate_name": "NOT1_248",
+        "output_wire": "N713",
+        "num_inputs": 1,
+        "type_onehot": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_283",
+      {
+        "gate_type": "not",
+        "gate_name": "NOT1_251",
+        "output_wire": "N722",
+        "num_inputs": 1,
+        "type_onehot": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_284",
+      {
+        "gate_type": "not",
+        "gate_name": "NOT1_361",
+        "output_wire": "N866",
+        "num_inputs": 1,
+        "type_onehot": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_285",
+      {
+        "gate_type": "or",
+        "gate_name": "OR2_19",
+        "output_wire": "N298",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_286",
+      {
+        "gate_type": "or",
+        "gate_name": "OR2_21",
+        "output_wire": "N302",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_287",
+      {
+        "gate_type": "or",
+        "gate_name": "OR2_23",
+        "output_wire": "N304",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_288",
+      {
+        "gate_type": "or",
+        "gate_name": "OR2_25",
+        "output_wire": "N306",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_289",
+      {
+        "gate_type": "or",
+        "gate_name": "OR2_27",
+        "output_wire": "N308",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_290",
+      {
+        "gate_type": "or",
+        "gate_name": "OR2_37",
+        "output_wire": "N325",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_291",
+      {
+        "gate_type": "or",
+        "gate_name": "OR2_39",
+        "output_wire": "N327",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_292",
+      {
+        "gate_type": "or",
+        "gate_name": "OR2_41",
+        "output_wire": "N329",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_293",
+      {
+        "gate_type": "or",
+        "gate_name": "OR2_43",
+        "output_wire": "N331",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_294",
+      {
+        "gate_type": "or",
+        "gate_name": "OR2_56",
+        "output_wire": "N419",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_295",
+      {
+        "gate_type": "or",
+        "gate_name": "OR2_61",
+        "output_wire": "N349",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_296",
+      {
+        "gate_type": "or",
+        "gate_name": "OR2_83",
+        "output_wire": "N446",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_297",
+      {
+        "gate_type": "or",
+        "gate_name": "OR2_145",
+        "output_wire": "N499",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_298",
+      {
+        "gate_type": "or",
+        "gate_name": "OR2_147",
+        "output_wire": "N501",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_299",
+      {
+        "gate_type": "or",
+        "gate_name": "OR2_165",
+        "output_wire": "N519",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_300",
+      {
+        "gate_type": "or",
+        "gate_name": "OR2_167",
+        "output_wire": "N521",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_301",
+      {
+        "gate_type": "or",
+        "gate_name": "OR2_205",
+        "output_wire": "N593",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_302",
+      {
+        "gate_type": "or",
+        "gate_name": "OR2_208",
+        "output_wire": "N600",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_303",
+      {
+        "gate_type": "or",
+        "gate_name": "OR2_211",
+        "output_wire": "N609",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_304",
+      {
+        "gate_type": "or",
+        "gate_name": "OR2_214",
+        "output_wire": "N619",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_305",
+      {
+        "gate_type": "or",
+        "gate_name": "OR2_217",
+        "output_wire": "N628",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_306",
+      {
+        "gate_type": "or",
+        "gate_name": "OR2_220",
+        "output_wire": "N635",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_307",
+      {
+        "gate_type": "or",
+        "gate_name": "OR2_223",
+        "output_wire": "N644",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_308",
+      {
+        "gate_type": "or",
+        "gate_name": "OR2_226",
+        "output_wire": "N654",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_309",
+      {
+        "gate_type": "or",
+        "gate_name": "g1",
+        "output_wire": "N350",
+        "num_inputs": 4,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_310",
+      {
+        "gate_type": "not",
+        "gate_name": "g2",
+        "output_wire": "n_87",
+        "num_inputs": 1,
+        "type_onehot": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_311",
+      {
+        "gate_type": "not",
+        "gate_name": "g3",
+        "output_wire": "n_88",
+        "num_inputs": 1,
+        "type_onehot": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_312",
+      {
+        "gate_type": "not",
+        "gate_name": "g4",
+        "output_wire": "n_89",
+        "num_inputs": 1,
+        "type_onehot": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_313",
+      {
+        "gate_type": "and",
+        "gate_name": "g5",
+        "output_wire": "n_91",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_314",
+      {
+        "gate_type": "not",
+        "gate_name": "g6",
+        "output_wire": "n_90",
+        "num_inputs": 1,
+        "type_onehot": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_315",
+      {
+        "gate_type": "and",
+        "gate_name": "g7",
+        "output_wire": "n_92",
+        "num_inputs": 2,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_316",
+      {
+        "gate_type": "and",
+        "gate_name": "g8",
+        "output_wire": "N400",
+        "num_inputs": 4,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_317",
+      {
+        "gate_type": "or",
+        "gate_name": "g9",
+        "output_wire": "N488",
+        "num_inputs": 4,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_318",
+      {
+        "gate_type": "not",
+        "gate_name": "g10",
+        "output_wire": "n_93",
+        "num_inputs": 1,
+        "type_onehot": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_319",
+      {
+        "gate_type": "not",
+        "gate_name": "g11",
+        "output_wire": "n_94",
+        "num_inputs": 1,
+        "type_onehot": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_320",
+      {
+        "gate_type": "not",
+        "gate_name": "g12",
+        "output_wire": "n_95",
+        "num_inputs": 1,
+        "type_onehot": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_321",
+      {
+        "gate_type": "and",
+        "gate_name": "g13",
+        "output_wire": "N476",
+        "num_inputs": 4,
+        "type_onehot": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      "gate_322",
+      {
+        "gate_type": "not",
+        "gate_name": "g14",
+        "output_wire": "n_96",
+        "num_inputs": 1,
+        "type_onehot": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  ],
+  "edges": [
+    [
+      "gate_1",
+      "gate_204"
+    ],
+    [
+      "gate_2",
+      "gate_205"
+    ],
+    [
+      "gate_3",
+      "gate_206"
+    ],
+    [
+      "gate_4",
+      "gate_207"
+    ],
+    [
+      "gate_5",
+      "gate_195"
+    ],
+    [
+      "gate_6",
+      "gate_252"
+    ],
+    [
+      "gate_7",
+      "gate_253"
+    ],
+    [
+      "gate_8",
+      "gate_250"
+    ],
+    [
+      "gate_9",
+      "gate_241"
+    ],
+    [
+      "gate_10",
+      "gate_242"
+    ],
+    [
+      "gate_11",
+      "gate_219"
+    ],
+    [
+      "gate_12",
+      "gate_243"
+    ],
+    [
+      "gate_13",
+      "gate_220"
+    ],
+    [
+      "gate_14",
+      "gate_238"
+    ],
+    [
+      "gate_15",
+      "gate_221"
+    ],
+    [
+      "gate_17",
+      "gate_196"
+    ],
+    [
+      "gate_18",
+      "gate_197"
+    ],
+    [
+      "gate_19",
+      "gate_198"
+    ],
+    [
+      "gate_20",
+      "gate_199"
+    ],
+    [
+      "gate_21",
+      "gate_251"
+    ],
+    [
+      "gate_22",
+      "gate_196"
+    ],
+    [
+      "gate_23",
+      "gate_197"
+    ],
+    [
+      "gate_24",
+      "gate_198"
+    ],
+    [
+      "gate_25",
+      "gate_199"
+    ],
+    [
+      "gate_26",
+      "gate_200"
+    ],
+    [
+      "gate_27",
+      "gate_201"
+    ],
+    [
+      "gate_28",
+      "gate_202"
+    ],
+    [
+      "gate_29",
+      "gate_203"
+    ],
+    [
+      "gate_30",
+      "gate_204"
+    ],
+    [
+      "gate_31",
+      "gate_205"
+    ],
+    [
+      "gate_32",
+      "gate_206"
+    ],
+    [
+      "gate_33",
+      "gate_207"
+    ],
+    [
+      "gate_34",
+      "gate_208"
+    ],
+    [
+      "gate_35",
+      "gate_208"
+    ],
+    [
+      "gate_36",
+      "gate_209"
+    ],
+    [
+      "gate_37",
+      "gate_209"
+    ],
+    [
+      "gate_38",
+      "gate_210"
+    ],
+    [
+      "gate_39",
+      "gate_210"
+    ],
+    [
+      "gate_40",
+      "gate_211"
+    ],
+    [
+      "gate_41",
+      "gate_211"
+    ],
+    [
+      "gate_42",
+      "gate_214"
+    ],
+    [
+      "gate_43",
+      "gate_215"
+    ],
+    [
+      "gate_44",
+      "gate_216"
+    ],
+    [
+      "gate_45",
+      "gate_217"
+    ],
+    [
+      "gate_46",
+      "gate_218"
+    ],
+    [
+      "gate_47",
+      "gate_212"
+    ],
+    [
+      "gate_48",
+      "gate_213"
+    ],
+    [
+      "gate_49",
+      "gate_212"
+    ],
+    [
+      "gate_50",
+      "gate_213"
+    ],
+    [
+      "gate_51",
+      "gate_214"
+    ],
+    [
+      "gate_52",
+      "gate_215"
+    ],
+    [
+      "gate_53",
+      "gate_216"
+    ],
+    [
+      "gate_54",
+      "gate_217"
+    ],
+    [
+      "gate_55",
+      "gate_218"
+    ],
+    [
+      "gate_56",
+      "gate_219"
+    ],
+    [
+      "gate_57",
+      "gate_220"
+    ],
+    [
+      "gate_58",
+      "gate_221"
+    ],
+    [
+      "gate_59",
+      "gate_67"
+    ],
+    [
+      "gate_59",
+      "gate_92"
+    ],
+    [
+      "gate_59",
+      "gate_244"
+    ],
+    [
+      "gate_60",
+      "gate_69"
+    ],
+    [
+      "gate_60",
+      "gate_93"
+    ],
+    [
+      "gate_60",
+      "gate_245"
+    ],
+    [
+      "gate_61",
+      "gate_71"
+    ],
+    [
+      "gate_61",
+      "gate_94"
+    ],
+    [
+      "gate_61",
+      "gate_246"
+    ],
+    [
+      "gate_62",
+      "gate_73"
+    ],
+    [
+      "gate_62",
+      "gate_88"
+    ],
+    [
+      "gate_62",
+      "gate_239"
+    ],
+    [
+      "gate_63",
+      "gate_75"
+    ],
+    [
+      "gate_63",
+      "gate_84"
+    ],
+    [
+      "gate_63",
+      "gate_232"
+    ],
+    [
+      "gate_64",
+      "gate_77"
+    ],
+    [
+      "gate_64",
+      "gate_85"
+    ],
+    [
+      "gate_64",
+      "gate_233"
+    ],
+    [
+      "gate_65",
+      "gate_79"
+    ],
+    [
+      "gate_65",
+      "gate_86"
+    ],
+    [
+      "gate_65",
+      "gate_234"
+    ],
+    [
+      "gate_66",
+      "gate_81"
+    ],
+    [
+      "gate_66",
+      "gate_82"
+    ],
+    [
+      "gate_66",
+      "gate_222"
+    ],
+    [
+      "gate_67",
+      "gate_223"
+    ],
+    [
+      "gate_68",
+      "gate_223"
+    ],
+    [
+      "gate_69",
+      "gate_224"
+    ],
+    [
+      "gate_70",
+      "gate_224"
+    ],
+    [
+      "gate_71",
+      "gate_225"
+    ],
+    [
+      "gate_72",
+      "gate_225"
+    ],
+    [
+      "gate_73",
+      "gate_226"
+    ],
+    [
+      "gate_74",
+      "gate_226"
+    ],
+    [
+      "gate_75",
+      "gate_227"
+    ],
+    [
+      "gate_76",
+      "gate_227"
+    ],
+    [
+      "gate_77",
+      "gate_228"
+    ],
+    [
+      "gate_78",
+      "gate_228"
+    ],
+    [
+      "gate_79",
+      "gate_229"
+    ],
+    [
+      "gate_80",
+      "gate_229"
+    ],
+    [
+      "gate_81",
+      "gate_230"
+    ],
+    [
+      "gate_82",
+      "gate_231"
+    ],
+    [
+      "gate_83",
+      "gate_231"
+    ],
+    [
+      "gate_84",
+      "gate_235"
+    ],
+    [
+      "gate_85",
+      "gate_236"
+    ],
+    [
+      "gate_86",
+      "gate_237"
+    ],
+    [
+      "gate_87",
+      "gate_238"
+    ],
+    [
+      "gate_88",
+      "gate_240"
+    ],
+    [
+      "gate_89",
+      "gate_241"
+    ],
+    [
+      "gate_90",
+      "gate_242"
+    ],
+    [
+      "gate_91",
+      "gate_243"
+    ],
+    [
+      "gate_92",
+      "gate_247"
+    ],
+    [
+      "gate_93",
+      "gate_248"
+    ],
+    [
+      "gate_94",
+      "gate_249"
+    ],
+    [
+      "gate_95",
+      "gate_250"
+    ],
+    [
+      "gate_96",
+      "gate_284"
+    ],
+    [
+      "gate_97",
+      "gate_251"
+    ],
+    [
+      "gate_98",
+      "gate_252"
+    ],
+    [
+      "gate_99",
+      "gate_253"
+    ],
+    [
+      "gate_100",
+      "gate_255"
+    ],
+    [
+      "gate_100",
+      "gate_294"
+    ],
+    [
+      "gate_101",
+      "gate_109"
+    ],
+    [
+      "gate_101",
+      "gate_170"
+    ],
+    [
+      "gate_101",
+      "gate_186"
+    ],
+    [
+      "gate_101",
+      "gate_318"
+    ],
+    [
+      "gate_101",
+      "gate_321"
+    ],
+    [
+      "gate_102",
+      "gate_319"
+    ],
+    [
+      "gate_102",
+      "gate_321"
+    ],
+    [
+      "gate_105",
+      "gate_257"
+    ],
+    [
+      "gate_106",
+      "gate_258"
+    ],
+    [
+      "gate_107",
+      "gate_259"
+    ],
+    [
+      "gate_108",
+      "gate_260"
+    ],
+    [
+      "gate_109",
+      "gate_26"
+    ],
+    [
+      "gate_109",
+      "gate_27"
+    ],
+    [
+      "gate_109",
+      "gate_28"
+    ],
+    [
+      "gate_109",
+      "gate_29"
+    ],
+    [
+      "gate_110",
+      "gate_295"
+    ],
+    [
+      "gate_111",
+      "gate_121"
+    ],
+    [
+      "gate_112",
+      "gate_122"
+    ],
+    [
+      "gate_113",
+      "gate_123"
+    ],
+    [
+      "gate_114",
+      "gate_124"
+    ],
+    [
+      "gate_115",
+      "gate_109"
+    ],
+    [
+      "gate_115",
+      "gate_170"
+    ],
+    [
+      "gate_116",
+      "gate_125"
+    ],
+    [
+      "gate_117",
+      "gate_126"
+    ],
+    [
+      "gate_118",
+      "gate_127"
+    ],
+    [
+      "gate_119",
+      "gate_128"
+    ],
+    [
+      "gate_120",
+      "gate_263"
+    ],
+    [
+      "gate_121",
+      "gate_17"
+    ],
+    [
+      "gate_121",
+      "gate_264"
+    ],
+    [
+      "gate_122",
+      "gate_17"
+    ],
+    [
+      "gate_122",
+      "gate_265"
+    ],
+    [
+      "gate_123",
+      "gate_18"
+    ],
+    [
+      "gate_123",
+      "gate_266"
+    ],
+    [
+      "gate_124",
+      "gate_18"
+    ],
+    [
+      "gate_124",
+      "gate_267"
+    ],
+    [
+      "gate_125",
+      "gate_19"
+    ],
+    [
+      "gate_125",
+      "gate_268"
+    ],
+    [
+      "gate_126",
+      "gate_19"
+    ],
+    [
+      "gate_126",
+      "gate_269"
+    ],
+    [
+      "gate_127",
+      "gate_20"
+    ],
+    [
+      "gate_127",
+      "gate_270"
+    ],
+    [
+      "gate_128",
+      "gate_20"
+    ],
+    [
+      "gate_128",
+      "gate_271"
+    ],
+    [
+      "gate_129",
+      "gate_130"
+    ],
+    [
+      "gate_130",
+      "gate_30"
+    ],
+    [
+      "gate_130",
+      "gate_31"
+    ],
+    [
+      "gate_130",
+      "gate_32"
+    ],
+    [
+      "gate_130",
+      "gate_33"
+    ],
+    [
+      "gate_130",
+      "gate_35"
+    ],
+    [
+      "gate_130",
+      "gate_37"
+    ],
+    [
+      "gate_130",
+      "gate_39"
+    ],
+    [
+      "gate_130",
+      "gate_41"
+    ],
+    [
+      "gate_131",
+      "gate_34"
+    ],
+    [
+      "gate_131",
+      "gate_36"
+    ],
+    [
+      "gate_131",
+      "gate_38"
+    ],
+    [
+      "gate_131",
+      "gate_40"
+    ],
+    [
+      "gate_132",
+      "gate_139"
+    ],
+    [
+      "gate_133",
+      "gate_140"
+    ],
+    [
+      "gate_134",
+      "gate_141"
+    ],
+    [
+      "gate_135",
+      "gate_142"
+    ],
+    [
+      "gate_136",
+      "gate_192"
+    ],
+    [
+      "gate_137",
+      "gate_193"
+    ],
+    [
+      "gate_138",
+      "gate_189"
+    ],
+    [
+      "gate_139",
+      "gate_47"
+    ],
+    [
+      "gate_139",
+      "gate_272"
+    ],
+    [
+      "gate_140",
+      "gate_47"
+    ],
+    [
+      "gate_140",
+      "gate_273"
+    ],
+    [
+      "gate_141",
+      "gate_48"
+    ],
+    [
+      "gate_141",
+      "gate_274"
+    ],
+    [
+      "gate_142",
+      "gate_48"
+    ],
+    [
+      "gate_142",
+      "gate_275"
+    ],
+    [
+      "gate_143",
+      "gate_51"
+    ],
+    [
+      "gate_143",
+      "gate_151"
+    ],
+    [
+      "gate_143",
+      "gate_301"
+    ],
+    [
+      "gate_144",
+      "gate_52"
+    ],
+    [
+      "gate_144",
+      "gate_152"
+    ],
+    [
+      "gate_144",
+      "gate_302"
+    ],
+    [
+      "gate_145",
+      "gate_53"
+    ],
+    [
+      "gate_145",
+      "gate_153"
+    ],
+    [
+      "gate_145",
+      "gate_303"
+    ],
+    [
+      "gate_146",
+      "gate_54"
+    ],
+    [
+      "gate_146",
+      "gate_154"
+    ],
+    [
+      "gate_146",
+      "gate_304"
+    ],
+    [
+      "gate_147",
+      "gate_55"
+    ],
+    [
+      "gate_147",
+      "gate_155"
+    ],
+    [
+      "gate_147",
+      "gate_305"
+    ],
+    [
+      "gate_148",
+      "gate_56"
+    ],
+    [
+      "gate_148",
+      "gate_156"
+    ],
+    [
+      "gate_148",
+      "gate_306"
+    ],
+    [
+      "gate_149",
+      "gate_57"
+    ],
+    [
+      "gate_149",
+      "gate_157"
+    ],
+    [
+      "gate_149",
+      "gate_307"
+    ],
+    [
+      "gate_150",
+      "gate_58"
+    ],
+    [
+      "gate_150",
+      "gate_158"
+    ],
+    [
+      "gate_150",
+      "gate_308"
+    ],
+    [
+      "gate_151",
+      "gate_59"
+    ],
+    [
+      "gate_151",
+      "gate_96"
+    ],
+    [
+      "gate_151",
+      "gate_276"
+    ],
+    [
+      "gate_152",
+      "gate_60"
+    ],
+    [
+      "gate_152",
+      "gate_191"
+    ],
+    [
+      "gate_152",
+      "gate_277"
+    ],
+    [
+      "gate_153",
+      "gate_61"
+    ],
+    [
+      "gate_153",
+      "gate_176"
+    ],
+    [
+      "gate_153",
+      "gate_278"
+    ],
+    [
+      "gate_154",
+      "gate_62"
+    ],
+    [
+      "gate_154",
+      "gate_168"
+    ],
+    [
+      "gate_154",
+      "gate_279"
+    ],
+    [
+      "gate_155",
+      "gate_63"
+    ],
+    [
+      "gate_155",
+      "gate_166"
+    ],
+    [
+      "gate_155",
+      "gate_280"
+    ],
+    [
+      "gate_156",
+      "gate_64"
+    ],
+    [
+      "gate_156",
+      "gate_188"
+    ],
+    [
+      "gate_156",
+      "gate_281"
+    ],
+    [
+      "gate_157",
+      "gate_65"
+    ],
+    [
+      "gate_157",
+      "gate_174"
+    ],
+    [
+      "gate_157",
+      "gate_282"
+    ],
+    [
+      "gate_158",
+      "gate_66"
+    ],
+    [
+      "gate_158",
+      "gate_164"
+    ],
+    [
+      "gate_158",
+      "gate_283"
+    ],
+    [
+      "gate_159",
+      "gate_164"
+    ],
+    [
+      "gate_160",
+      "gate_174"
+    ],
+    [
+      "gate_161",
+      "gate_188"
+    ],
+    [
+      "gate_162",
+      "gate_176"
+    ],
+    [
+      "gate_163",
+      "gate_191"
+    ],
+    [
+      "gate_164",
+      "gate_86"
+    ],
+    [
+      "gate_164",
+      "gate_234"
+    ],
+    [
+      "gate_165",
+      "gate_166"
+    ],
+    [
+      "gate_166",
+      "gate_88"
+    ],
+    [
+      "gate_166",
+      "gate_167"
+    ],
+    [
+      "gate_166",
+      "gate_175"
+    ],
+    [
+      "gate_166",
+      "gate_190"
+    ],
+    [
+      "gate_166",
+      "gate_239"
+    ],
+    [
+      "gate_167",
+      "gate_168"
+    ],
+    [
+      "gate_168",
+      "gate_94"
+    ],
+    [
+      "gate_168",
+      "gate_246"
+    ],
+    [
+      "gate_169",
+      "gate_96"
+    ],
+    [
+      "gate_170",
+      "gate_131"
+    ],
+    [
+      "gate_171",
+      "gate_174"
+    ],
+    [
+      "gate_172",
+      "gate_188"
+    ],
+    [
+      "gate_173",
+      "gate_191"
+    ],
+    [
+      "gate_174",
+      "gate_85"
+    ],
+    [
+      "gate_174",
+      "gate_233"
+    ],
+    [
+      "gate_175",
+      "gate_176"
+    ],
+    [
+      "gate_176",
+      "gate_93"
+    ],
+    [
+      "gate_176",
+      "gate_245"
+    ],
+    [
+      "gate_182",
+      "gate_254"
+    ],
+    [
+      "gate_183",
+      "gate_294"
+    ],
+    [
+      "gate_183",
+      "gate_296"
+    ],
+    [
+      "gate_184",
+      "gate_256"
+    ],
+    [
+      "gate_185",
+      "gate_295"
+    ],
+    [
+      "gate_185",
+      "gate_309"
+    ],
+    [
+      "gate_185",
+      "gate_314"
+    ],
+    [
+      "gate_186",
+      "gate_130"
+    ],
+    [
+      "gate_187",
+      "gate_188"
+    ],
+    [
+      "gate_188",
+      "gate_84"
+    ],
+    [
+      "gate_188",
+      "gate_165"
+    ],
+    [
+      "gate_188",
+      "gate_232"
+    ],
+    [
+      "gate_190",
+      "gate_191"
+    ],
+    [
+      "gate_191",
+      "gate_92"
+    ],
+    [
+      "gate_191",
+      "gate_169"
+    ],
+    [
+      "gate_191",
+      "gate_244"
+    ],
+    [
+      "gate_194",
+      "gate_195"
+    ],
+    [
+      "gate_195",
+      "gate_186"
+    ],
+    [
+      "gate_196",
+      "gate_132"
+    ],
+    [
+      "gate_196",
+      "gate_297"
+    ],
+    [
+      "gate_197",
+      "gate_133"
+    ],
+    [
+      "gate_197",
+      "gate_298"
+    ],
+    [
+      "gate_198",
+      "gate_134"
+    ],
+    [
+      "gate_198",
+      "gate_299"
+    ],
+    [
+      "gate_199",
+      "gate_135"
+    ],
+    [
+      "gate_199",
+      "gate_300"
+    ],
+    [
+      "gate_200",
+      "gate_143"
+    ],
+    [
+      "gate_201",
+      "gate_144"
+    ],
+    [
+      "gate_202",
+      "gate_145"
+    ],
+    [
+      "gate_203",
+      "gate_146"
+    ],
+    [
+      "gate_204",
+      "gate_143"
+    ],
+    [
+      "gate_205",
+      "gate_144"
+    ],
+    [
+      "gate_206",
+      "gate_145"
+    ],
+    [
+      "gate_207",
+      "gate_146"
+    ],
+    [
+      "gate_208",
+      "gate_147"
+    ],
+    [
+      "gate_209",
+      "gate_148"
+    ],
+    [
+      "gate_210",
+      "gate_149"
+    ],
+    [
+      "gate_211",
+      "gate_150"
+    ],
+    [
+      "gate_214",
+      "gate_179"
+    ],
+    [
+      "gate_215",
+      "gate_180"
+    ],
+    [
+      "gate_216",
+      "gate_181"
+    ],
+    [
+      "gate_217",
+      "gate_178"
+    ],
+    [
+      "gate_218",
+      "gate_177"
+    ],
+    [
+      "gate_219",
+      "gate_192"
+    ],
+    [
+      "gate_220",
+      "gate_193"
+    ],
+    [
+      "gate_221",
+      "gate_189"
+    ],
+    [
+      "gate_222",
+      "gate_230"
+    ],
+    [
+      "gate_223",
+      "gate_179"
+    ],
+    [
+      "gate_224",
+      "gate_180"
+    ],
+    [
+      "gate_225",
+      "gate_181"
+    ],
+    [
+      "gate_226",
+      "gate_178"
+    ],
+    [
+      "gate_227",
+      "gate_177"
+    ],
+    [
+      "gate_228",
+      "gate_192"
+    ],
+    [
+      "gate_229",
+      "gate_193"
+    ],
+    [
+      "gate_230",
+      "gate_87"
+    ],
+    [
+      "gate_231",
+      "gate_189"
+    ],
+    [
+      "gate_232",
+      "gate_235"
+    ],
+    [
+      "gate_233",
+      "gate_236"
+    ],
+    [
+      "gate_234",
+      "gate_237"
+    ],
+    [
+      "gate_235",
+      "gate_89"
+    ],
+    [
+      "gate_236",
+      "gate_90"
+    ],
+    [
+      "gate_237",
+      "gate_91"
+    ],
+    [
+      "gate_238",
+      "gate_189"
+    ],
+    [
+      "gate_239",
+      "gate_240"
+    ],
+    [
+      "gate_240",
+      "gate_95"
+    ],
+    [
+      "gate_241",
+      "gate_177"
+    ],
+    [
+      "gate_242",
+      "gate_192"
+    ],
+    [
+      "gate_243",
+      "gate_193"
+    ],
+    [
+      "gate_244",
+      "gate_247"
+    ],
+    [
+      "gate_245",
+      "gate_248"
+    ],
+    [
+      "gate_246",
+      "gate_249"
+    ],
+    [
+      "gate_247",
+      "gate_97"
+    ],
+    [
+      "gate_248",
+      "gate_98"
+    ],
+    [
+      "gate_249",
+      "gate_99"
+    ],
+    [
+      "gate_250",
+      "gate_178"
+    ],
+    [
+      "gate_251",
+      "gate_179"
+    ],
+    [
+      "gate_252",
+      "gate_180"
+    ],
+    [
+      "gate_253",
+      "gate_181"
+    ],
+    [
+      "gate_255",
+      "gate_296"
+    ],
+    [
+      "gate_256",
+      "gate_129"
+    ],
+    [
+      "gate_258",
+      "gate_129"
+    ],
+    [
+      "gate_264",
+      "gate_22"
+    ],
+    [
+      "gate_265",
+      "gate_22"
+    ],
+    [
+      "gate_266",
+      "gate_23"
+    ],
+    [
+      "gate_267",
+      "gate_23"
+    ],
+    [
+      "gate_268",
+      "gate_24"
+    ],
+    [
+      "gate_269",
+      "gate_24"
+    ],
+    [
+      "gate_270",
+      "gate_25"
+    ],
+    [
+      "gate_271",
+      "gate_25"
+    ],
+    [
+      "gate_272",
+      "gate_49"
+    ],
+    [
+      "gate_273",
+      "gate_49"
+    ],
+    [
+      "gate_274",
+      "gate_50"
+    ],
+    [
+      "gate_275",
+      "gate_50"
+    ],
+    [
+      "gate_276",
+      "gate_68"
+    ],
+    [
+      "gate_277",
+      "gate_70"
+    ],
+    [
+      "gate_278",
+      "gate_72"
+    ],
+    [
+      "gate_278",
+      "gate_163"
+    ],
+    [
+      "gate_279",
+      "gate_74"
+    ],
+    [
+      "gate_279",
+      "gate_162"
+    ],
+    [
+      "gate_279",
+      "gate_173"
+    ],
+    [
+      "gate_280",
+      "gate_76"
+    ],
+    [
+      "gate_281",
+      "gate_78"
+    ],
+    [
+      "gate_282",
+      "gate_80"
+    ],
+    [
+      "gate_282",
+      "gate_161"
+    ],
+    [
+      "gate_283",
+      "gate_83"
+    ],
+    [
+      "gate_283",
+      "gate_160"
+    ],
+    [
+      "gate_283",
+      "gate_172"
+    ],
+    [
+      "gate_285",
+      "gate_16"
+    ],
+    [
+      "gate_285",
+      "gate_120"
+    ],
+    [
+      "gate_286",
+      "gate_121"
+    ],
+    [
+      "gate_287",
+      "gate_122"
+    ],
+    [
+      "gate_288",
+      "gate_123"
+    ],
+    [
+      "gate_289",
+      "gate_124"
+    ],
+    [
+      "gate_290",
+      "gate_125"
+    ],
+    [
+      "gate_291",
+      "gate_126"
+    ],
+    [
+      "gate_292",
+      "gate_127"
+    ],
+    [
+      "gate_293",
+      "gate_128"
+    ],
+    [
+      "gate_295",
+      "gate_261"
+    ],
+    [
+      "gate_297",
+      "gate_139"
+    ],
+    [
+      "gate_298",
+      "gate_140"
+    ],
+    [
+      "gate_299",
+      "gate_141"
+    ],
+    [
+      "gate_300",
+      "gate_142"
+    ],
+    [
+      "gate_301",
+      "gate_59"
+    ],
+    [
+      "gate_301",
+      "gate_169"
+    ],
+    [
+      "gate_302",
+      "gate_60"
+    ],
+    [
+      "gate_302",
+      "gate_163"
+    ],
+    [
+      "gate_302",
+      "gate_173"
+    ],
+    [
+      "gate_302",
+      "gate_190"
+    ],
+    [
+      "gate_303",
+      "gate_61"
+    ],
+    [
+      "gate_303",
+      "gate_162"
+    ],
+    [
+      "gate_303",
+      "gate_173"
+    ],
+    [
+      "gate_303",
+      "gate_175"
+    ],
+    [
+      "gate_303",
+      "gate_190"
+    ],
+    [
+      "gate_304",
+      "gate_62"
+    ],
+    [
+      "gate_304",
+      "gate_167"
+    ],
+    [
+      "gate_304",
+      "gate_175"
+    ],
+    [
+      "gate_304",
+      "gate_190"
+    ],
+    [
+      "gate_305",
+      "gate_63"
+    ],
+    [
+      "gate_305",
+      "gate_165"
+    ],
+    [
+      "gate_306",
+      "gate_64"
+    ],
+    [
+      "gate_306",
+      "gate_161"
+    ],
+    [
+      "gate_306",
+      "gate_172"
+    ],
+    [
+      "gate_306",
+      "gate_187"
+    ],
+    [
+      "gate_307",
+      "gate_65"
+    ],
+    [
+      "gate_307",
+      "gate_160"
+    ],
+    [
+      "gate_307",
+      "gate_171"
+    ],
+    [
+      "gate_307",
+      "gate_172"
+    ],
+    [
+      "gate_307",
+      "gate_187"
+    ],
+    [
+      "gate_308",
+      "gate_66"
+    ],
+    [
+      "gate_308",
+      "gate_159"
+    ],
+    [
+      "gate_308",
+      "gate_171"
+    ],
+    [
+      "gate_308",
+      "gate_187"
+    ],
+    [
+      "gate_309",
+      "gate_262"
+    ],
+    [
+      "gate_310",
+      "gate_309"
+    ],
+    [
+      "gate_311",
+      "gate_309"
+    ],
+    [
+      "gate_312",
+      "gate_309"
+    ],
+    [
+      "gate_313",
+      "gate_316"
+    ],
+    [
+      "gate_314",
+      "gate_313"
+    ],
+    [
+      "gate_315",
+      "gate_316"
+    ],
+    [
+      "gate_316",
+      "gate_42"
+    ],
+    [
+      "gate_316",
+      "gate_43"
+    ],
+    [
+      "gate_316",
+      "gate_44"
+    ],
+    [
+      "gate_316",
+      "gate_45"
+    ],
+    [
+      "gate_316",
+      "gate_46"
+    ],
+    [
+      "gate_316",
+      "gate_136"
+    ],
+    [
+      "gate_316",
+      "gate_137"
+    ],
+    [
+      "gate_316",
+      "gate_138"
+    ],
+    [
+      "gate_317",
+      "gate_147"
+    ],
+    [
+      "gate_317",
+      "gate_148"
+    ],
+    [
+      "gate_317",
+      "gate_149"
+    ],
+    [
+      "gate_317",
+      "gate_150"
+    ],
+    [
+      "gate_318",
+      "gate_317"
+    ],
+    [
+      "gate_319",
+      "gate_317"
+    ],
+    [
+      "gate_320",
+      "gate_317"
+    ],
+    [
+      "gate_321",
+      "gate_200"
+    ],
+    [
+      "gate_321",
+      "gate_201"
+    ],
+    [
+      "gate_321",
+      "gate_202"
+    ],
+    [
+      "gate_321",
+      "gate_203"
+    ],
+    [
+      "gate_322",
+      "gate_321"
+    ]
+  ],
+  "n_nodes": 323,
+  "n_edges": 440,
+  "critical_path_ns": 2.97
+}

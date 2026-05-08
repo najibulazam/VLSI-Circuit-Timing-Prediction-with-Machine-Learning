@@ -1,0 +1,10 @@
+{
+    "DESIGN_NAME": "c17",
+    "VERILOG_FILES": "dir::src/*.v",
+    "CLOCK_PERIOD": 10,
+    "CLOCK_PORT": null,
+    "DESIGN_IS_CORE": true,
+    "FP_CORE_UTIL": 5,
+    "DIE_AREA": "0 0 200 200",
+    "RUN_PDN": false
+}
